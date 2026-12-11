@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Produtos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Catálogo de Produtos</h1>
+
+  <div class="filtros">
+    <input type="text" id="nome" placeholder="Pesquisar pelo nome...">
+
+    <select id="categoria">
+      <option value="">Todas as categorias</option>
+    </select>
+
+    <select id="ordenar">
+      <option value="">Sem ordenação</option>
+      <option value="titulo">Título</option>
+      <option value="preco">Preço</option>
+    </select>
+
+    <select id="ordem">
+      <option value="asc">Crescente</option>
+      <option value="desc">Decrescente</option>
+    </select>
+
+    <select id="limit">
+      <option value="5">5 por página</option>
+      <option value="10" selected>10 por página</option>
+      <option value="20">20 por página</option>
+    </select>
+
+    <button id="btnBuscar">Buscar</button>
+  </div>
+
+  <p id="mensagem"></p>
+
+  <div id="lista" class="lista"></div>
+
+  <div class="paginacao">
+    <button id="btnAnterior">Anterior</button>
+    <span id="infoPagina"></span>
+    <button id="btnProxima">Próxima</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
